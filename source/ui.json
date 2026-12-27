@@ -1,0 +1,990 @@
+{
+ "kit": {
+  "theme": "amber",
+  "accent": "ffffa63c"
+ },
+ "qlinkGroups": "columns",
+ "pages": [
+  {
+   "name": "QUICK",
+   "art": [
+    {
+     "image": "main.png",
+     "x": 663,
+     "y": 45,
+     "w": 598,
+     "h": 559
+    }
+   ],
+   "controls": [
+    {
+     "param": "Cutoff",
+     "widget": "knob"
+    },
+    {
+     "param": "Sub Level",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Resonance",
+     "widget": "knob"
+    },
+    {
+     "param": "Detune",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Filter Env",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Vintage Drift",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Drive",
+     "widget": "knob"
+    },
+    {
+     "param": "Master",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "OSC 1-2",
+   "art": [
+    {
+     "image": "main.png",
+     "x": 663,
+     "y": 45,
+     "w": 598,
+     "h": 559
+    }
+   ],
+   "controls": [
+    {
+     "param": "Osc1 Wave",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Osc2 Wave",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Osc1 Octave",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Osc2 Octave",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Osc1 Fine",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Osc2 Fine",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Osc1 Mix",
+     "widget": "knob"
+    },
+    {
+     "param": "Osc2 Mix",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "OSC 3",
+   "art": [
+    {
+     "image": "main.png",
+     "x": 663,
+     "y": 45,
+     "w": 598,
+     "h": 559
+    }
+   ],
+   "controls": [
+    {
+     "param": "Osc3 Wave",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Sub Wave",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Osc3 Octave",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Noise Type",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Osc3 Fine",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Noise Level",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Osc3 Mix",
+     "widget": "knob"
+    },
+    {
+     "param": "PWM/Shape",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "X-MOD",
+   "art": [
+    {
+     "image": "main.png",
+     "x": 663,
+     "y": 45,
+     "w": 598,
+     "h": 559
+    }
+   ],
+   "controls": [
+    {
+     "param": "Osc1>2 X-Mod",
+     "widget": "knob"
+    },
+    {
+     "param": "Osc Model",
+     "widget": "switch"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Osc2 Sync",
+     "widget": "switch"
+    },
+    {
+     "param": "Osc2 Wave",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Osc3 FM",
+     "widget": "knob"
+    },
+    {
+     "param": "Osc2 Octave",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "PWM/Shape",
+     "widget": "knob"
+    },
+    {
+     "param": "Osc2 Fine",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "FILTER",
+   "art": [
+    {
+     "image": "main.png",
+     "x": 663,
+     "y": 45,
+     "w": 598,
+     "h": 559
+    }
+   ],
+   "controls": [
+    {
+     "param": "Filter Model",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Filter Env",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Cutoff",
+     "widget": "knob"
+    },
+    {
+     "param": "Key Track",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Resonance",
+     "widget": "knob"
+    },
+    {
+     "param": "Slope/Morph",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Drive",
+     "widget": "knob"
+    },
+    {
+     "param": "Juno HPF",
+     "widget": "knob",
+     "overlay": "menu"
+    }
+   ]
+  },
+  {
+   "name": "FILTER 2",
+   "art": [
+    {
+     "image": "main.png",
+     "x": 663,
+     "y": 45,
+     "w": 598,
+     "h": 559
+    }
+   ],
+   "controls": [
+    {
+     "param": "Highpass",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Accent",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Highpass Freq",
+     "widget": "knob"
+    },
+    {
+     "param": "Pan",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Bass Comp",
+     "widget": "knob"
+    },
+    {
+     "param": "Cutoff",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Vel to Filter",
+     "widget": "knob"
+    },
+    {
+     "param": "Resonance",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "ENV",
+   "art": [
+    {
+     "image": "main.png",
+     "x": 663,
+     "y": 45,
+     "w": 598,
+     "h": 559
+    }
+   ],
+   "controls": [
+    {
+     "param": "Amp Attack",
+     "widget": "knob"
+    },
+    {
+     "param": "Filt Attack",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Amp Decay",
+     "widget": "knob"
+    },
+    {
+     "param": "Filt Decay",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Amp Sustain",
+     "widget": "knob"
+    },
+    {
+     "param": "Filt Sustain",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Amp Release",
+     "widget": "knob"
+    },
+    {
+     "param": "Filt Release",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "VOICE",
+   "art": [
+    {
+     "image": "main.png",
+     "x": 663,
+     "y": 45,
+     "w": 598,
+     "h": 559
+    }
+   ],
+   "controls": [
+    {
+     "param": "Env3 Attack",
+     "widget": "knob"
+    },
+    {
+     "param": "Voice Mode",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Env3 Decay",
+     "widget": "knob"
+    },
+    {
+     "param": "Unison Voices",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Env3 Sustain",
+     "widget": "knob"
+    },
+    {
+     "param": "Stereo Spread",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Env3 Release",
+     "widget": "knob"
+    },
+    {
+     "param": "Glide",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "LFO",
+   "art": [
+    {
+     "image": "main.png",
+     "x": 663,
+     "y": 45,
+     "w": 598,
+     "h": 559
+    }
+   ],
+   "controls": [
+    {
+     "param": "LFO1 Wave",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "LFO2 Wave",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "LFO1 Rate",
+     "widget": "knob"
+    },
+    {
+     "param": "LFO2 Rate",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "LFO1 Sync",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "LFO2 Sync",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "LFO1 Fade In",
+     "widget": "knob"
+    },
+    {
+     "param": "LFO2 Fade In",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "MOD 1-2",
+   "art": [
+    {
+     "image": "main.png",
+     "x": 663,
+     "y": 45,
+     "w": 598,
+     "h": 559
+    }
+   ],
+   "controls": [
+    {
+     "param": "Mod1 Source",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Mod2 Source",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Mod1 Dest",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Mod2 Dest",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Mod1 Amount",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Mod2 Amount",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Bend Range",
+     "widget": "knob"
+    },
+    {
+     "param": "Vel to Amp",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "MOD 3-4",
+   "art": [
+    {
+     "image": "main.png",
+     "x": 663,
+     "y": 45,
+     "w": 598,
+     "h": 559
+    }
+   ],
+   "controls": [
+    {
+     "param": "Mod3 Source",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Mod4 Source",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Mod3 Dest",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Mod4 Dest",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Mod3 Amount",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Mod4 Amount",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Vel to Filter",
+     "widget": "knob"
+    },
+    {
+     "param": "Osc3 FM",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "MOD 5-6",
+   "art": [
+    {
+     "image": "main.png",
+     "x": 663,
+     "y": 45,
+     "w": 598,
+     "h": 559
+    }
+   ],
+   "controls": [
+    {
+     "param": "Mod5 Source",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Mod6 Source",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Mod5 Dest",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Mod6 Dest",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Mod5 Amount",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Mod6 Amount",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Vibrato Rate",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "SAT-CHO",
+   "art": [
+    {
+     "image": "main.png",
+     "x": 663,
+     "y": 45,
+     "w": 598,
+     "h": 559
+    }
+   ],
+   "controls": [
+    {
+     "param": "Sat Amount",
+     "widget": "knob"
+    },
+    {
+     "param": "Chorus Mode",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Sat Type",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Chorus Mix",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Sat Position",
+     "widget": "switch"
+    },
+    {
+     "param": "Chorus Width",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Sat Mix",
+     "widget": "knob"
+    },
+    {
+     "param": "Chorus Noise",
+     "widget": "switch"
+    }
+   ]
+  },
+  {
+   "name": "CHORUS",
+   "art": [
+    {
+     "image": "main.png",
+     "x": 663,
+     "y": 45,
+     "w": 598,
+     "h": 559
+    }
+   ],
+   "controls": [
+    {
+     "param": "Chorus Mode",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Chorus Width",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Chorus Mix",
+     "widget": "knob"
+    },
+    {
+     "param": "Chorus Noise",
+     "widget": "switch"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Chorus Rate",
+     "widget": "knob"
+    },
+    {
+     "param": "Grit",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Chorus Depth",
+     "widget": "knob"
+    },
+    {
+     "param": "Space",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "DELAY",
+   "art": [
+    {
+     "image": "main.png",
+     "x": 663,
+     "y": 45,
+     "w": 598,
+     "h": 559
+    }
+   ],
+   "controls": [
+    {
+     "param": "Delay Sync",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Ping-Pong",
+     "widget": "switch"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Delay Time",
+     "widget": "knob"
+    },
+    {
+     "param": "Delay LowCut",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Delay Fdbk",
+     "widget": "knob"
+    },
+    {
+     "param": "Delay HiCut",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Delay Mix",
+     "widget": "knob"
+    },
+    {
+     "param": "Wow/Flutter",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "REVERB",
+   "art": [
+    {
+     "image": "main.png",
+     "x": 663,
+     "y": 45,
+     "w": 598,
+     "h": 559
+    }
+   ],
+   "controls": [
+    {
+     "param": "Reverb Type",
+     "widget": "switch"
+    },
+    {
+     "param": "Reverb Mix",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Pre-Delay",
+     "widget": "knob"
+    },
+    {
+     "param": "Reverb Size",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Decay",
+     "widget": "knob"
+    },
+    {
+     "param": "Reverb Width",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Damping",
+     "widget": "knob"
+    },
+    {
+     "param": "Reverb LoCut",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "PERFORM",
+   "art": [
+    {
+     "image": "main.png",
+     "x": 663,
+     "y": 45,
+     "w": 598,
+     "h": 559
+    }
+   ],
+   "controls": [
+    {
+     "param": "Grit",
+     "widget": "knob"
+    },
+    {
+     "param": "Quality",
+     "widget": "switch"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Space",
+     "widget": "knob"
+    },
+    {
+     "param": "Chord",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Mutate",
+     "widget": "knob"
+    },
+    {
+     "param": "Stereo Spread",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Variation",
+     "widget": "knob"
+    },
+    {
+     "param": "Master",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "ARP",
+   "art": [
+    {
+     "image": "main.png",
+     "x": 663,
+     "y": 45,
+     "w": 598,
+     "h": 559
+    }
+   ],
+   "controls": [
+    {
+     "param": "Arp Mode",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Arp Gate",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Arp Rate",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Arp Swing",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Arp Octaves",
+     "widget": "knob"
+    },
+    {
+     "param": "Chord",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Arp Latch",
+     "widget": "switch"
+    },
+    {
+     "param": "Voice Mode",
+     "widget": "knob",
+     "overlay": "menu"
+    }
+   ]
+  }
+ ]
+}

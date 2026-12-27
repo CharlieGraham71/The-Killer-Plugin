@@ -1,0 +1,19 @@
+{
+  "name": "Model X-D",
+  "manufacturer": "Husky Audio",
+  "version": "1.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "HjcL",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "supportsMPE": true,
+  "file32": "VST/model-x-d-arm32.so",
+  "file64": "VST/model-x-d-arm64.so",
+  "description": "Model X-D: an 8-voice, three-oscillator analogue-style synth with two filters, modulation matrix and effects.",
+  "author": "Husky Audio",
+  "url": "",
+  "license": "Copyright (c) 2026 CharlieGraham71 (Husky Audio). All rights reserved."
+}
